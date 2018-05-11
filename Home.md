@@ -1,4 +1,4 @@
 Welcome to the mcpeserver wiki!
 
-Basic Usage
-WebSocket Management Interface
+* [Basic Usage](Basic-Usage)
+* WebSocket Management Interface
