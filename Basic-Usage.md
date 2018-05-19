@@ -37,7 +37,7 @@ The command will auto link the `games` directory to current directory (Helpful f
 ### -bin
 Minecraft Server Binary Path (default "bin")
 ### -data
-Minecraft Server Data Path (default "bin")
+Minecraft Server Data Path (default "data")
 ### -link
 World Link Path (default "games")
 ### -prompt
